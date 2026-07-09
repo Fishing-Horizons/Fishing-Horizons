@@ -1,0 +1,10 @@
+{
+  "Changes": [
+    {
+      "LogName": "Aquarium fish load",
+      "Action": "Load",
+      "Target": "Mods/waymeeNhaku.FishingHorizons/AquariumFish, Mods/waymeeNhaku.FishingHorizons/SpriteFish",
+      "FromFile": "assets/{{TargetWithoutPath}}.png"
+    }
+  ]
+}

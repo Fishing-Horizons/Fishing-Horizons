@@ -1,0 +1,815 @@
+{
+  "Changes": [
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Scardinius":{
+	 "Name": "Scardinius",
+	 "DisplayName": "{{i18n:scardinius.name}}",
+	 "Description": "{{i18n:scardinius.description}}",
+	 "Edibility": 12,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 40,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "0",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian","fish_has_roe"]
+	}
+}
+},
+{
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Silver_Carp":{
+	 "Name": "Silver_Carp",
+	 "DisplayName": "{{i18n:silver_carp.name}}",
+	 "Description": "{{i18n:silver_carp.description}}",
+	 "Edibility": 27,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 65,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "1",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian","fish_has_roe"]
+	}
+}},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Asp":{
+	 "Name": "Asp",
+	 "DisplayName": "{{i18n:asp.name}}",
+	 "Description": "{{i18n:asp.description}}",
+	 "Edibility": 60,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 210,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "2",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}
+}},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Snakehead":{
+	 "Name": "Snakehead",
+	 "DisplayName": "{{i18n:snakehead.name}}",
+	 "Description": "{{i18n:snakehead.description}}",
+	 "Edibility": 52,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 110,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "3",	
+	 "ContextTags": ["fish_talk_carnivore","allergen_fish","food_nonvegetarian", "fish_has_roe"]
+	}
+}},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Electric_Eel":{
+	 "Name": "Electric_Eel",
+	 "DisplayName": "{{i18n:electric_eel.name}}",
+	 "Description": "{{i18n:electric_eel.description}}",
+	 "Edibility": 23,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 95,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "4",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Tench":{
+	 "Name": "Tench",
+	 "DisplayName": "{{i18n:tench.name}}",
+	 "Description": "{{i18n:tench.description}}",
+	 "Edibility": 70,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 90,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "5",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Golden_Amur":{
+	 "Name": "Golden_Amur",
+	 "DisplayName": "{{i18n:golden_amur.name}}",
+	 "Description": "{{i18n:golden_amur.description}}",
+	 "Edibility": 23,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 80,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "6",	
+	 "ContextTags": ["fish_talk_carnivore","allergen_fish", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Pond_Frog":{
+	 "Name": "Pond_Frog",
+	 "DisplayName": "{{i18n:pond_frog.name}}",
+	 "Description": "{{i18n:pond_frog.description}}",
+	 "Edibility": 5,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 45,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "7",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Winter_Frog":{
+	 "Name": "Winter_Frog",
+	 "DisplayName": "{{i18n:winter_frog.name}}",
+	 "Description": "{{i18n:winter_frog.description}}",
+	 "Edibility": 10,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 70,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "8",	
+	 "ContextTags": ["fish_talk_carnivore","color_dark_blue","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Latimeria":{
+	 "Name": "Latimeria",
+	 "DisplayName": "{{i18n:latimeria.name}}",
+	 "Description": "{{i18n:latimeria.description}}",
+	 "Edibility": 30,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 340,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "9",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Chinese_Sleeper":{
+	 "Name": "Chinese_Sleeper",
+	 "DisplayName": "{{i18n:chinese_sleeper.name}}",
+	 "Description": "{{i18n:chinese_sleeper.description}}",
+	 "Edibility": 20,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 65,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "10",	
+	 "ContextTags": ["fish_talk_carnivore", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Ruffe":{
+	 "Name": "Ruffe",
+	 "DisplayName": "{{i18n:ruffe.name}}",
+	 "Description": "{{i18n:ruffe.description}}",
+	 "Edibility": 45,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 70,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "11",
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Sebastes":{
+	 "Name": "Sebastes",
+	 "DisplayName": "{{i18n:sebastes.name}}",
+	 "Description": "{{i18n:sebastes.description}}",
+	 "Edibility": 45,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 60,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "12",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Mackerel":{
+	 "Name": "Mackerel",
+	 "DisplayName": "{{i18n:mackerel.name}}",
+	 "Description": "{{i18n:mackerel.description}}",
+	 "Edibility": 40,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 130,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "13",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Flying_Fish":{
+	 "Name": "Flying_Fish",
+	 "DisplayName": "{{i18n:flying_fish.name}}",
+	 "Description": "{{i18n:flying_fish.description}}",
+	 "Edibility": 17,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 60,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "14",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Coryphaena":{
+	 "Name": "Coryphaena",
+	 "DisplayName": "{{i18n:coryphaena.name}}",
+	 "Description": "{{i18n:coryphaena.description}}",
+	 "Edibility": 58,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 230,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "15",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Jawfish":{
+	 "Name": "Jawfish",
+	 "DisplayName": "{{i18n:jawfish.name}}",
+	 "Description": "{{i18n:jawfish.description}}",
+	 "Edibility": 65,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 125,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "16",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Tiger_Shark":{
+	 "Name": "Tiger_Shark",
+	 "DisplayName": "{{i18n:tiger_shark.name}}",
+	 "Description": "{{i18n:tiger_shark.description}}",
+	 "Edibility": 80,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 390,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "17",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Sea_Turtle":{
+	 "Name": "Sea_Turtle",
+	 "DisplayName": "{{i18n:sea_turtle.name}}",
+	 "Description": "{{i18n:sea_turtle.description}}",
+	 "Edibility": 30,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 42,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "18",	
+	 "ContextTags": ["fish_talk_carnivore","allergen_fish", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Loach":{
+	 "Name": "Loach",
+	 "DisplayName": "{{i18n:loach.name}}",
+	 "Description": "{{i18n:loach.description}}",
+	 "Edibility": 12,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 55,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "19",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Mirror_Carp":{
+	 "Name": "Mirror_Carp",
+	 "DisplayName": "{{i18n:mirror_carp.name}}",
+	 "Description": "{{i18n:mirror_carp.description}}",
+	 "Edibility": 42,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 75,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "20",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Redtail_Catfish":{
+	 "Name": "Redtail_Catfish",
+	 "DisplayName": "{{i18n:redtail_catfish.name}}",
+	 "Description": "{{i18n:redtail_catfish.description}}",
+	 "Edibility": -20,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 180,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "21",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Pink_Dolphin":{
+	 "Name": "Pink_Dolphin",
+	 "DisplayName": "{{i18n:pink_dolphin.name}}",
+	 "Description": "{{i18n:pink_dolphin.description}}",
+	 "Edibility": 65,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 225,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "22",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Marlin":{
+	 "Name": "Marlin",
+	 "DisplayName": "{{i18n:marlin.name}}",
+	 "Description": "{{i18n:marlin.description}}",
+	 "Edibility": 140,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 390,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "23",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Moray_Eel":{
+	 "Name": "Moray_Eel",
+	 "DisplayName": "{{i18n:moray_eel.name}}",
+	 "Description": "{{i18n:moray_eel.description}}",
+	 "Edibility": 16,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 160,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "24",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Ocean_Sunfish":{
+	 "Name": "Ocean_Sunfish",
+	 "DisplayName": "{{i18n:ocean_sunfish.name}}",
+	 "Description": "{{i18n:ocean_sunfish.description}}",
+	 "Edibility": 31,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 290,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "25",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Triggerfish":{
+	 "Name": "Triggerfish",
+	 "DisplayName": "{{i18n:triggerfish.name}}",
+	 "Description": "{{i18n:triggerfish.description}}",
+	 "Edibility": 20,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 90,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "26",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	"Crucian_Carp":{
+  "Name": "Crucian_Carp",
+	 "DisplayName": "{{i18n:crucian_carp.name}}",
+	 "Description": "{{i18n:crucian_carp​.description}}",
+	 "Edibility": 25,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 35,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "27",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Beaver_Fish":{
+	 "Name": "Beaver_Fish",
+	 "DisplayName": "{{i18n:beaver_fish.name}}",
+	 "Description": "{{i18n:beaver_fish.description}}",
+	 "Edibility": -22,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 160,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "28",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Channel_Catfish":{
+	 "Name": "Channel_Catfish",
+	 "DisplayName": "{{i18n:channel_catfish.name}}",
+	 "Description": "{{i18n:channel_catfish.description}}",
+	 "Edibility": -20,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 190,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "29",	
+	 "ContextTags": ["fish_talk_carnivore","color_dark_green","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Radioactive_Crucian":{
+	 "Name": "Radioactive_Crucian",
+	 "DisplayName": "{{i18n:radioactive_crucian.name}}",
+	 "Description": "{{i18n:radioactive_crucian.description}}",
+	 "Edibility": -34,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 70,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "30",	
+	 "ContextTags": ["fish_talk_carnivore","color_green","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+		"LogName": "Fish Data Info",
+		"Action": "EditData",
+		"Target": "Data/Objects",
+		"Entries": {
+	 	 "Beluga":{
+	 "Name": "Beluga",
+	 "DisplayName": "{{i18n:beluga.name}}",
+	 "Description": "{{i18n:beluga.description}}",
+	 "Edibility": 32,
+	 "Type": "Fish",
+	 "Category": -4,
+	 "Price": 300,
+	 "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+	 "SpriteIndex": "31",	
+	 "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+	}}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Tarpon":{
+     "Name": "Tarpon",
+     "DisplayName": "{{i18n:tarpon.name}}",
+     "Description": "{{i18n:tarpon.description}}",
+     "Edibility": 17,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 170,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "32",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Deep_Sea_Tuna":{
+     "Name": "Deep_Sea_Tuna",
+     "DisplayName": "{{i18n:deep_sea_tuna.name}}",
+     "Description": "{{i18n:deep_sea_tuna.description}}",
+     "Edibility": 28,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 210,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "33",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+		"LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Golden_Trout":{
+     "Name": "Golden_Trout",
+     "DisplayName": "{{i18n:golden_trout.name}}",
+     "Description": "{{i18n:golden_trout.description}}",
+     "Edibility": 24,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 120,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "34",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Radioactive_Perch":{
+     "Name": "Radioactive_Perch",
+     "DisplayName": "{{i18n:radioactive_perch.name}}",
+     "Description": "{{i18n:radioactive_perch.description}}",
+     "Edibility": -40,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 150,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "35",
+     "ContextTags": ["fish_talk_carnivore","color_sea_green","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Musky":{
+     "Name": "Musky",
+     "DisplayName": "{{i18n:musky.name}}",
+     "Description": "{{i18n:musky.description}}",
+     "Edibility": 20,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 180,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "36",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+		"LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Dolly_Varden_Trout":{
+     "Name": "Dolly_Varden_Trout",
+     "DisplayName": "{{i18n:dolly_varden_trout.name}}",
+     "Description": "{{i18n:dolly_varden_trout.description}}",
+     "Edibility": -8,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 80,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "37",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Bersh":{
+     "Name": "Bersh",
+     "DisplayName": "{{i18n:bersh.name}}",
+     "Description": "{{i18n:bersh.description}}",
+     "Edibility": 20,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 100,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "38",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Sea_Bream":{
+     "Name": "Sea_Bream",
+     "DisplayName": "{{i18n:sea_bream.name}}",
+     "Description": "{{i18n:sea_bream.description}}",
+     "Edibility": -8,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 140,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "39",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Peeper":{
+     "Name": "Peeper",
+     "DisplayName": "{{i18n:peeper.name}}",
+     "Description": "{{i18n:peeper.description}}",
+     "Edibility": -30,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 140,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "40",
+     "ContextTags": ["fish_talk_carnivore","color_dark_blue","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "King_Crab":{
+     "Name": "King_Crab",
+     "DisplayName": "{{i18n:king_crab.name}}",
+     "Description": "{{i18n:king_crab.description}}",
+     "Edibility": 20,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 200,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "41",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Blue_Crayfish":{
+     "Name": "Blue_Crayfish",
+     "DisplayName": "{{i18n:blue_crayfish.name}}",
+     "Description": "{{i18n:blue_crayfish.description}}",
+     "Edibility": 15,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 100,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "42",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "River_Shrimp":{
+     "Name": "River_Shrimp",
+     "DisplayName": "{{i18n:river_shrimp.name}}",
+     "Description": "{{i18n:river_shrimp.description}}",
+     "Edibility": 10,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 80,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "43",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+},
+    {
+        "LogName": "Fish Data Info",
+        "Action": "EditData",
+        "Target": "Data/Objects",
+        "Entries": {
+          "Firefly_Crab":{
+     "Name": "Firefly_Crab",
+     "DisplayName": "{{i18n:firefly_crab.name}}",
+     "Description": "{{i18n:firefly_crab.description}}",
+     "Edibility": 10,
+     "Type": "Fish",
+     "Category": -4,
+     "Price": 90,
+     "Texture": "Mods\\waymeeNhaku.FishingHorizons\\SpriteFish",
+     "SpriteIndex": "44",
+     "ContextTags": ["fish_talk_carnivore","food_nonvegetarian", "fish_has_roe"]
+    }}
+}
+]
+}

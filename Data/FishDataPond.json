@@ -1,0 +1,2838 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Scardinius": {
+					"Id": "Scardinius",
+					"RequiredTags": [
+						"id_(o)Scardinius"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "86",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "378",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "86",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "378",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)378 4"
+						],
+						"5": [
+							"(O)378 1",
+							"(O)378 10"
+						],
+						"7": [
+							"(O)378 15"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Silver_Carp": {
+					"Id": "Silver_Carp",
+					"RequiredTags": [
+						"id_(o)Silver_Carp"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "80",
+							"MinQuantity": 1,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "380",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "80",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "380",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)153 4"
+						],
+						"5": [
+							"(O)157 1",
+							"(O)157 10"
+						],
+						"7": [
+							"(O)153 15"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Asp": {
+					"Id": "Asp",
+					"RequiredTags": [
+						"id_(o)Asp"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "265",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "62",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)84 2"
+						],
+						"5": [
+							"(O)62 1",
+							"(O)62 3"
+						],
+						"7": [
+							"(O)228 2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Snakehead": {
+					"Id": "Snakehead",
+					"RequiredTags": [
+						"id_(o)Snakehead"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "382",
+							"MinQuantity": 7,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "535",
+							"MinQuantity": 1,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "382",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "535",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)382 10"
+						],
+						"5": [
+							"(O)390 10",
+							"(O)390 50"
+						],
+						"7": [
+							"(O)702 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Electric_Eel": {
+					"Id": "Electric_Eel",
+					"RequiredTags": [
+						"id_(o)Electric_Eel"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 	
+                                                        "RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "86",
+							"MinQuantity": 1,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "574",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "388",
+							"MinQuantity": 1,
+							"MaxQuantity": 10
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "388",
+							"MinQuantity": 1,
+							"MaxQuantity": 5
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)388 5"
+						],
+						"5": [
+							"(O)382 3",
+							"(O)382 5"
+						],
+						"7": [
+							"(O)334 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Tench": {
+					"Id": "Tench",
+					"RequiredTags": [
+						"id_(o)Tench"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "941",
+							"MinQuantity": 20,
+							"MaxQuantity": 99
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "70",
+							"MinQuantity": 2,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "70",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "153",
+							"MinQuantity": 3,
+							"MaxQuantity": 9
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)403 3"
+						],
+						"5": [
+							"(O)78 1",
+							"(O)78 3"
+						],
+						"7": [
+							"(O)259  10"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Golden_Amur": {
+					"Id": "Golden_Amur",
+					"RequiredTags": [
+						"id_(o)Golden_Amur"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "68",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "68",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)384  2"
+						],
+						"5": [
+							"(O)336 1",
+							"(O)336 2"
+						],
+						"7": [
+							"(O)68 2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Pond_Frog": {
+					"Id": "Pond_Frog",
+					"RequiredTags": [
+						"id_(o)Pond_Frog"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "941",
+							"MinQuantity": 1,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "153",
+							"MinQuantity": 1,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "157",
+							"MinQuantity": 1,
+							"MaxQuantity": 20
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "157",
+							"MinQuantity": 1,
+							"MaxQuantity": 10
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)153  2"
+						],
+						"5": [
+							"(O)78 1",
+							"(O)78 5"
+						],
+						"7": [
+							"(O)941 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Winter_Frog": {
+					"Id": "Winter_Frog",
+					"RequiredTags": [
+						"id_(o)Winter_Frog"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "566",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "157",
+							"MinQuantity": 1,
+							"MaxQuantity": 20
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "157",
+							"MinQuantity": 1,
+							"MaxQuantity": 10
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)157  2"
+						],
+						"5": [
+							"(O)414 1",
+							"(O)414 2"
+						],
+						"7": [
+							"(O)84 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Latimeria": {
+					"Id": "Latimeria",
+					"RequiredTags": [
+						"id_(o)Latimeria"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "337",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "386",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "66",
+							"MinQuantity": 1,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "577",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)66 5"
+						],
+						"5": [
+							"(O)338 15",
+							"(O)338 20"
+						],
+						"7": [
+							"(O)337 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Chinese_Sleeper": {
+					"Id": "Chinese_Sleeper",
+					"RequiredTags": [
+						"id_(o)Chinese_Sleeper"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "334",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "693",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "64",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "709",
+							"MinQuantity": 1,
+							"MaxQuantity": 10
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)334  2"
+						],
+						"5": [
+							"(O)78 1",
+							"(O)78 5"
+						],
+						"7": [
+							"(O)82 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Ruffe": {
+					"Id": "Ruffe",
+					"RequiredTags": [
+						"id_(o)Ruffe"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "536",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "536",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)129 1"
+						],
+						"5": [
+							"(O)418 1",
+							"(O)418 2"
+						],
+						"7": [
+							"(O)84 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Sebastes": {
+					"Id": "Sebastes",
+					"RequiredTags": [
+						"id_(o)Sebastes"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "266",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "547",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "537",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "563",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)129 1"
+						],
+						"5": [
+							"(O)82 1",
+							"(O)82 2"
+						],
+						"7": [
+							"(O)537 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Mackerel": {
+					"Id": "Mackerel",
+					"RequiredTags": [
+						"id_(o)Mackerel"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "536",
+							"MinQuantity": 2,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "561",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "719",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "372",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)129 1"
+						],
+						"5": [
+							"(O)129 1",
+							"(O)129 2"
+						],
+						"7": [
+							"(O)129 4"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Flying_Fish": {
+					"Id": "Flying_Fish",
+					"RequiredTags": [
+						"id_(o)Flying_Fish"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "394",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "719",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "414",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "392",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)338 3"
+						],
+						"5": [
+							"(O)372 1",
+							"(O)372 2"
+						],
+						"7": [
+							"(O)392  1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Coryphaena": {
+					"Id": "Coryphaena",
+					"RequiredTags": [
+						"id_(o)Coryphaena"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "681",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "805",
+							"MinQuantity": 10,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "90",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "774",
+							"MinQuantity": 5,
+							"MaxQuantity": 14
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)60 1"
+						],
+						"5": [
+							"(O)393 1",
+							"(O)393 3"
+						],
+						"7": [
+							"(O)614  2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Jawfish": {
+					"Id": "Jawfish",
+					"RequiredTags": [
+						"id_(o)Jawfish"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "213",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "732",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "229",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "216",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)216 3"
+						],
+						"5": [
+							"(O)229 1",
+							"(O)229 2"
+						],
+						"7": [
+							"(O)223 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Tiger_Shark": {
+					"Id": "Tiger_Shark",
+					"RequiredTags": [
+						"id_(o)Tiger_Shark"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "877",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "703",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "692",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "531",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)338 3"
+						],
+						"5": [
+							"(O)72 1",
+							"(O)72 2"
+						],
+						"7": [
+							"(O)130  2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Sea_Turtle": {
+					"Id": "Sea_Turtle",
+					"RequiredTags": [
+						"id_(o)Sea_Turtle"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "685",
+							"MinQuantity": 10,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "392",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "723",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "152",
+							"MinQuantity": 3,
+							"MaxQuantity": 9
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)152 3"
+						],
+						"5": [
+							"(O)393 1",
+							"(O)393 3"
+						],
+						"7": [
+							"(O)397  3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Loach": {
+					"Id": "Loach",
+					"RequiredTags": [
+						"id_(o)Loach"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "380",
+							"MinQuantity": 10,
+							"MaxQuantity": 15
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "84",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "380",
+							"MinQuantity": 3,
+							"MaxQuantity": 6
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)380 4"
+						],
+						"5": [
+							"(O)80 1",
+							"(O)80 3"
+						],
+						"7": [
+							"(O)84  2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Mirror_Сarp": {
+					"Id": "Mirror_Сarp",
+					"RequiredTags": [
+						"id_(o)Mirror_Сarp"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "430",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "724",
+							"MinQuantity": 2,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "211",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "86",
+							"MinQuantity": 3,
+							"MaxQuantity": 4
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)86 1"
+						],
+						"5": [
+							"(O)153 1",
+							"(O)153 3"
+						],
+						"7": [
+							"(O)178  40"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Redtail_Catfish": {
+					"Id": "Redtail_Catfish",
+					"RequiredTags": [
+						"id_(o)Redtail_Catfish"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "82",
+							"MinQuantity": 2,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "684",
+							"MinQuantity": 6,
+							"MaxQuantity": 12
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "874",
+							"MinQuantity": 3,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "684",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)874 1"
+						],
+						"5": [
+							"(O)82 1",
+							"(O)82 3"
+						],
+						"7": [
+							"(O)874 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Pink_Dolphin": {
+					"Id": "Pink_Dolphin",
+					"RequiredTags": [
+						"id_(o)Pink_Dolphin"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "69",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "631",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "632",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "628",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)394 2"
+						],
+						"5": [
+							"(O)636 1",
+							"(O)636 2"
+						],
+						"7": [
+							"(O)636 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Marlin": {
+					"Id": "Marlin",
+					"RequiredTags": [
+						"id_(o)Marlin"
+					],
+					"SpawnTime": 5,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "72",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "921",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "877",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "394",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)62 2"
+						],
+						"5": [
+							"(O)131 1",
+							"(O)131 3"
+						],
+						"7": [
+							"(O)72 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Moray_Eel": {
+					"Id": "Moray_Eel",
+					"RequiredTags": [
+						"id_(o)Moray_Eel"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "724",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "635",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "724",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "635",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)635 2"
+						],
+						"5": [
+							"(O)131 1",
+							"(O)131 3"
+						],
+						"7": [
+							"(O)336 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Ocean_Sunfish": {
+					"Id": "Ocean_Sunfish",
+					"RequiredTags": [
+						"id_(o)Ocean_Sunfish"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "82",
+							"MinQuantity": 2,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)888 1"
+						],
+						"5": [
+							"(O)338 1",
+							"(O)338 3"
+						],
+						"7": [
+							"(O)874 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Triggerfish": {
+					"Id": "Triggerfish",
+					"RequiredTags": [
+						"id_(o)Triggerfish"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "774",
+							"MinQuantity": 10,
+							"MaxQuantity": 30
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "771",
+							"MinQuantity": 10,
+							"MaxQuantity": 20
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "90",
+							"MinQuantity": 1,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "774",
+							"MinQuantity": 3,
+							"MaxQuantity": 9
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)815 3"
+						],
+						"5": [
+							"(O)90 1",
+							"(O)90 4"
+						],
+						"7": [
+							"(O)614 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Crucian_Carp": {
+					"Id": "Crucian_Carp",
+					"RequiredTags": [
+						"id_(o)Crucian_Carp"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "684",
+							"MinQuantity": 12,
+							"MaxQuantity": 24
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "684",
+							"MinQuantity": 6,
+							"MaxQuantity": 12
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "684",
+							"MinQuantity": 3,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "684",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)153 4"
+						],
+						"5": [
+							"(O)684 1",
+							"(O)684 10"
+						],
+						"7": [
+							"(O)874 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Beaver_Fish": {
+					"Id": "Beaver_Fish",
+					"RequiredTags": [
+						"id_(o)Beaver_Fish"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "388",
+							"MinQuantity": 30,
+							"MaxQuantity": 70
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "709",
+							"MinQuantity": 10,
+							"MaxQuantity": 20
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "805",
+							"MinQuantity": 10,
+							"MaxQuantity": 19
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "403",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)382 20"
+						],
+						"5": [
+							"(O)709 5",
+							"(O)709 13"
+						],
+						"7": [
+							"(O)724 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Channel_Catfish": {
+					"Id": "Channel_Catfish",
+					"RequiredTags": [
+						"id_(o)Channel_Catfish"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "772",
+							"MinQuantity": 2,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "239",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "766",
+							"MinQuantity": 10,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "688",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)812 10"
+						],
+						"5": [
+							"(O)228 1",
+							"(O)228 3"
+						],
+						"7": [
+							"(O)136 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Radioactive_Crucian": {
+					"Id": "Radioactive_Crucian",
+					"RequiredTags": [
+						"id_(o)Radioactive_Crucian"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "910",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "259",
+							"MinQuantity": 3,
+							"MaxQuantity": 7
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "766",
+							"MinQuantity": 10,
+							"MaxQuantity": 25
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "766",
+							"MinQuantity": 5,
+							"MaxQuantity": 13
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)90 1"
+						],
+						"5": [
+							"(O)941 10",
+							"(O)941 30"
+						],
+						"7": [
+							"(O)259 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Beluga": {
+					"Id": "Beluga",
+					"RequiredTags": [
+						"id_(o)Beluga"
+					],
+					"SpawnTime": 3,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "459",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "689",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "86",
+							"MinQuantity": 3,
+							"MaxQuantity": 6
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "334",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)334 3"
+						],
+						"5": [
+							"(O)404 1",
+							"(O)404 5"
+						],
+						"7": [
+							"(O)86 8"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Tarpon": {
+					"Id": "Tarpon",
+					"RequiredTags": [
+						"id_(o)Tarpon"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "687",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "687",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "686",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "686",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "686",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)147 1"
+						],
+						"5": [
+							"(O)131 1",
+							"(O)131 3"
+						],
+						"7": [
+							"(O)130 2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Deep_Sea_Tuna": {
+					"Id": "Deep_Sea_Tuna",
+					"RequiredTags": [
+						"id_(o)Deep_Sea_Tuna"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "288",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "692",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "690",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "690",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "690",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)148 1"
+						],
+						"5": [
+							"(O)227 1",
+							"(O)227 3"
+						],
+						"7": [
+							"(O)575 1"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Golden_Trout": {
+					"Id": "Golden_Trout",
+					"RequiredTags": [
+						"id_(o)Golden_Trout"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 6
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "336",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)346 1"
+						],
+						"5": [
+							"(O)384 1",
+							"(O)384 3"
+						],
+						"7": [
+							"(O)336 1"
+						]
+					}
+				}
+			}
+		},
+		{			
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Radioactive_Perch": {
+					"Id": "Radioactive_Perch",
+					"RequiredTags": [
+						"id_(o)Radioactive_Perch"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "60",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "60",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "60",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "60",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "60",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)70 1"
+						],
+						"5": [
+							"(O)214 1",
+							"(O)214 3"
+						],
+						"7": [
+							"(O)457 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Musky": {
+					"Id": "Musky",
+					"RequiredTags": [
+						"id_(o)Musky"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "530",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "772",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "772",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "459",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "459",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)281 1"
+						],
+						"5": [
+							"(O)286 1",
+							"(O)286 3"
+						],
+						"7": [
+							"(O)700 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"dolly_varden_trout": {
+					"Id": "dolly_varden_trout",
+					"RequiredTags": [
+						"id_(o)dolly_varden_trout"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "534",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "637",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "302",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "286",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "286",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)64 1"
+						],
+						"5": [
+							"(O)82 1",
+							"(O)82 3"
+						],
+						"7": [
+							"(O)288 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"bersh": {
+					"Id": "bersh",
+					"RequiredTags": [
+						"id_(o)bersh"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "459",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "262",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "262",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "340",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "340",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)142 1"
+						],
+						"5": [
+							"(O)180 1",
+							"(O)180 3"
+						],
+						"7": [
+							"(O)384 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"sea_bream": {
+					"Id": "sea_bream",
+					"RequiredTags": [
+						"id_(o)sea_bream"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "681",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "577",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "564",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "564",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "564",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)306 1"
+						],
+						"5": [
+							"(O)380 1",
+							"(O)380 3"
+						],
+						"7": [
+							"(O)394 3"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Peeper": {
+					"Id": "Peeper",
+					"RequiredTags": [
+						"id_(o)Peeper"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.6,
+							"ItemID": "444",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.3,
+							"ItemID": "444",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "444",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "457",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "457",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)214 1"
+						],
+						"5": [
+							"(O)214 1",
+							"(O)214 3"
+						],
+						"7": [
+							"(O)444 2"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"King_Crab": {
+					"Id": "King_Crab",
+					"RequiredTags": [
+						"id_(o)King_Crab"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "286",
+							"MinQuantity": 5,
+							"MaxQuantity": 10
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "286",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)393 1"
+						],
+						"5": [
+							"(O)723 10",
+							"(O)723 30"
+						],
+						"7": [
+							"(O)723 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Blue_Crayfish": {
+					"Id": "Blue_Crayfish",
+					"RequiredTags": [
+						"id_(o)Blue_Crayfish"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "286",
+							"MinQuantity": 5,
+							"MaxQuantity": 10
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "286",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)393 1"
+						],
+						"5": [
+							"(O)723 10",
+							"(O)723 30"
+						],
+						"7": [
+							"(O)723 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"River_Shrimp": {
+					"Id": "River_Shrimp",
+					"RequiredTags": [
+						"id_(o)River_Shrimp"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "219",
+							"MinQuantity": 5,
+							"MaxQuantity": 10
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "286",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "834",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)393 1"
+						],
+						"5": [
+							"(O)723 10",
+							"(O)723 30"
+						],
+						"7": [
+							"(O)723 5"
+						]
+					}
+				}
+			}
+		},
+		{
+			"LogName": "Fish Pond Data",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"Firefly_Crab": {
+					"Id": "Firefly_Crab",
+					"RequiredTags": [
+						"id_(o)Firefly_Crab"
+					],
+					"SpawnTime": 4,
+					"ProducedItems": [
+						{ 
+							"RequiredPopulation": 10,
+							"Chance": 0.4,
+							"ItemID": "72",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						}, 
+						{
+							"RequiredPopulation": 10,
+							"Chance": 0.2,
+							"ItemID": "72",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 7,
+							"Chance": 0.5,
+							"ItemID": "66",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 5,
+							"Chance": 0.5,
+							"ItemID": "66",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 3,
+							"Chance": 0.4,
+							"ItemID": "66",
+							"MinQuantity": 3,
+							"MaxQuantity": 3
+						}
+					],
+					"PopulationGates": {
+						"3": [
+							"(O)749 1"
+						],
+						"5": [
+							"(O)84 1",
+							"(O)84 3"
+						],
+						"7": [
+							"(O)749 3"
+						]
+					}
+				}
+			}
+		}
+	]
+}

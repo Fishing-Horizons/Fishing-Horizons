@@ -1,0 +1,11 @@
+{
+  "Name": "Fishing Horizons",
+  "Author": "WayMee, Haku",
+  "Version": "1.1.0",
+  "Description": "This mod adds new fish to Stardew Valley",
+  "UniqueID": "waymeeNhaku.FishingHorizons",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+    },
+	"UpdateKeys": [ "Nexus:33606" ]
+}
