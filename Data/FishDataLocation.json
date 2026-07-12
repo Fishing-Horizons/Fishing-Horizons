@@ -8,7 +8,7 @@
         "Fish"
       ],
       "Entries": {
-                "Scardiwnius": {
+                "Scardinius": {
                     "Id": "Scardinius",
                     "ItemId": "Scardinius",
                     "Condition": "LOCATION_SEASON Here spring summer"
@@ -271,6 +271,11 @@
                     "Condition": "LOCATION_SEASON Here spring summer fall winter"
                 },
                 "Triggerfish": {
+                    "Id": "Triggerfish",
+                    "ItemId": "Triggerfish",
+                    "Condition": "LOCATION_SEASON Here summer fall"
+                },
+                "Sea_Turtle": {
                     "Id": "Triggerfish",
                     "ItemId": "Triggerfish",
                     "Condition": "LOCATION_SEASON Here summer fall"
