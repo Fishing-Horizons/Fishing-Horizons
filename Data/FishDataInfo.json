@@ -495,7 +495,7 @@
 	 	"Crucian_Carp":{
   "Name": "Crucian_Carp",
 	 "DisplayName": "{{i18n:crucian_carp.name}}",
-	 "Description": "{{i18n:crucian_carp​.description}}",
+	 "Description": "{{i18n:crucian_carp.description}}",
 	 "Edibility": 25,
 	 "Type": "Fish",
 	 "Category": -4,
