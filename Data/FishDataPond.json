@@ -1264,10 +1264,10 @@
 			"Action": "EditData",
 			"Target": "Data/FishPondData",
 			"Entries": {
-				"Mirror_Сarp": {
-					"Id": "Mirror_Сarp",
+				"Mirror_Carp": {
+					"Id": "Mirror_Carp",
 					"RequiredTags": [
-						"id_(o)Mirror_Сarp"
+						"id_(o)Mirror_Carp"
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
