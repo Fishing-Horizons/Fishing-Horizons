@@ -13,39 +13,18 @@
 					"SpawnTime": 3,
 					"ProducedItems": [
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+							"RequiredPopulation": 3,
+							"Chance": 0.08,
+							"ItemID": "153",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "86",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "378",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "86",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "378",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -75,40 +54,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "80",
-							"MinQuantity": 1,
-							"MaxQuantity": 5
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "380",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "80",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "380",
+							"Chance": 0.1,
+							"ItemID": "153",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -138,40 +96,26 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.05,
+							"ItemID": "686",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "684",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "265",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "84",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "84",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "62",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -201,39 +145,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "382",
-							"MinQuantity": 7,
-							"MaxQuantity": 25
-						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "535",
-							"MinQuantity": 1,
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "684",
+							"MinQuantity": 2,
 							"MaxQuantity": 5
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "382",
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "535",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -263,40 +187,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 	
-                                                        "RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.08,
+							"ItemID": "787",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "86",
-							"MinQuantity": 1,
-							"MaxQuantity": 5
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "574",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "388",
-							"MinQuantity": 1,
-							"MaxQuantity": 10
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "388",
-							"MinQuantity": 1,
-							"MaxQuantity": 5
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -326,40 +229,26 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "941",
-							"MinQuantity": 20,
-							"MaxQuantity": 99
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "70",
-							"MinQuantity": 2,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "70",
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
+							"ItemID": "773",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
+							"Chance": 0.08,
 							"ItemID": "153",
-							"MinQuantity": 3,
-							"MaxQuantity": 9
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -389,40 +278,26 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "336",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "336",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "68",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "68",
+							"RequiredPopulation": 9,
+							"Chance": 0.08,
+							"ItemID": "768",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "771",
+							"MinQuantity": 2,
+							"MaxQuantity": 8
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -452,40 +327,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "941",
-							"MinQuantity": 1,
-							"MaxQuantity": 25
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "153",
-							"MinQuantity": 1,
-							"MaxQuantity": 6
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "157",
-							"MinQuantity": 1,
-							"MaxQuantity": 20
-						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "157",
+							"Chance": 0.15,
+							"ItemID": "684",
 							"MinQuantity": 1,
-							"MaxQuantity": 10
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -515,40 +369,26 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
 							"ItemID": "84",
 							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "566",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "157",
-							"MinQuantity": 1,
-							"MaxQuantity": 20
+							"MaxQuantity": 1
 						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "157",
+							"Chance": 0.12,
+							"ItemID": "684",
 							"MinQuantity": 1,
-							"MaxQuantity": 10
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -578,40 +418,33 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "337",
+							"RequiredPopulation": 9,
+							"Chance": 0.01,
+							"ItemID": "72",
 							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
+							"ItemID": "821",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						},
 						{
 							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "386",
+							"Chance": 0.08,
+							"ItemID": "881",
 							"MinQuantity": 1,
 							"MaxQuantity": 3
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "66",
+							"RequiredPopulation": 1,
+							"Chance": 0.25,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 6
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "577",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -641,40 +474,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
+						{
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "684",
 							"MinQuantity": 1,
 							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "334",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "693",
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "64",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "709",
-							"MinQuantity": 1,
-							"MaxQuantity": 10
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -704,40 +516,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "536",
-							"MinQuantity": 2,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "84",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
 						{
 							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "536",
+							"Chance": 0.06,
+							"ItemID": "157",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						},
 						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "84",
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -767,40 +558,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "266",
-							"MinQuantity": 2,
-							"MaxQuantity": 4
-						},
 						{
 							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "547",
+							"Chance": 0.05,
+							"ItemID": "397",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "537",
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "563",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -830,38 +600,17 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 6,
+							"Chance": 0.06,
+							"ItemID": "247",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
 							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "536",
-							"MinQuantity": 2,
-							"MaxQuantity": 6
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "561",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "719",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "372",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						}
@@ -893,40 +642,12 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
 							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "394",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "719",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "414",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "392",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -956,40 +677,19 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
 							"ItemID": "681",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "805",
-							"MinQuantity": 10,
-							"MaxQuantity": 25
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "90",
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "774",
-							"MinQuantity": 5,
-							"MaxQuantity": 14
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1019,40 +719,19 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "213",
-							"MinQuantity": 2,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "732",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
 						{
 							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "229",
+							"Chance": 0.06,
+							"ItemID": "372",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						},
 						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "216",
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 1
+							"MaxQuantity": 2
 						}
 					],
 					"PopulationGates": {
@@ -1082,38 +761,24 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
+							"ItemID": "852",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"ItemID": "881",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.35,
 							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "877",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "703",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "692",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "531",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						}
@@ -1145,40 +810,26 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "685",
-							"MinQuantity": 10,
-							"MaxQuantity": 25
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "392",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"ItemID": "394",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "723",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
+							"MaxQuantity": 1
 						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
+							"Chance": 0.1,
 							"ItemID": "152",
-							"MinQuantity": 3,
-							"MaxQuantity": 9
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.5,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1208,40 +859,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
+							"ItemID": "681",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "84",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "380",
-							"MinQuantity": 10,
-							"MaxQuantity": 15
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "84",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "380",
-							"MinQuantity": 3,
-							"MaxQuantity": 6
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1264,47 +894,26 @@
 			"Action": "EditData",
 			"Target": "Data/FishPondData",
 			"Entries": {
-				"Mirror_Сarp": {
-					"Id": "Mirror_Сarp",
+				"Mirror_Carp": {
+					"Id": "Mirror_Carp",
 					"RequiredTags": [
-						"id_(o)Mirror_Сarp"
+						"id_(o)Mirror_Carp"
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.05,
+							"ItemID": "338",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "430",
-							"MinQuantity": 1,
 							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "724",
-							"MinQuantity": 2,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "211",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "86",
-							"MinQuantity": 3,
-							"MaxQuantity": 4
 						}
 					],
 					"PopulationGates": {
@@ -1334,40 +943,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "82",
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "684",
 							"MinQuantity": 2,
 							"MaxQuantity": 5
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "684",
-							"MinQuantity": 6,
-							"MaxQuantity": 12
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "874",
-							"MinQuantity": 3,
-							"MaxQuantity": 6
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "684",
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1395,40 +983,26 @@
 					"RequiredTags": [
 						"id_(o)Pink_Dolphin"
 					],
-					"SpawnTime": 3,
+					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
 							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "69",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "631",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "632",
+							"Chance": 0.02,
+							"ItemID": "797",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "628",
+							"RequiredPopulation": 7,
+							"Chance": 0.04,
+							"ItemID": "394",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 2,
+							"Chance": 0.12,
+							"ItemID": "372",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						}
@@ -1460,40 +1034,19 @@
 					],
 					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "72",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "921",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "877",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"ItemID": "693",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "394",
+							"RequiredPopulation": 1,
+							"Chance": 0.35,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1523,40 +1076,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "724",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
 						{
 							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "635",
+							"Chance": 0.05,
+							"ItemID": "397",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "724",
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "635",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
 						}
 					],
 					"PopulationGates": {
@@ -1584,42 +1116,21 @@
 					"RequiredTags": [
 						"id_(o)Ocean_Sunfish"
 					],
-					"SpawnTime": 3,
+					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "82",
-							"MinQuantity": 2,
-							"MaxQuantity": 5
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "812",
+							"RequiredPopulation": 8,
+							"Chance": 0.08,
+							"ItemID": "768",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.5,
+							"ItemID": "812",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
 						}
 					],
 					"PopulationGates": {
@@ -1649,40 +1160,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "774",
-							"MinQuantity": 10,
-							"MaxQuantity": 30
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "771",
-							"MinQuantity": 10,
-							"MaxQuantity": 20
-						},
 						{
 							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "90",
+							"Chance": 0.08,
+							"ItemID": "393",
 							"MinQuantity": 1,
-							"MaxQuantity": 5
+							"MaxQuantity": 2
 						},
 						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "774",
-							"MinQuantity": 3,
-							"MaxQuantity": 9
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1712,40 +1202,19 @@
 					],
 					"SpawnTime": 3,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "684",
-							"MinQuantity": 12,
-							"MaxQuantity": 24
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "684",
-							"MinQuantity": 6,
-							"MaxQuantity": 12
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "684",
-							"MinQuantity": 3,
-							"MaxQuantity": 6
-						},
 						{
 							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "684",
+							"Chance": 0.08,
+							"ItemID": "153",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.95,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1775,40 +1244,26 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
+						{
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"ItemID": "709",
+							"MinQuantity": 2,
+							"MaxQuantity": 4
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.2,
+							"ItemID": "388",
+							"MinQuantity": 5,
+							"MaxQuantity": 10
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
 							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "388",
-							"MinQuantity": 30,
-							"MaxQuantity": 70
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "709",
-							"MinQuantity": 10,
-							"MaxQuantity": 20
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "805",
-							"MinQuantity": 10,
-							"MaxQuantity": 19
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "403",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1838,40 +1293,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "772",
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"ItemID": "684",
 							"MinQuantity": 2,
 							"MaxQuantity": 5
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "239",
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "766",
-							"MinQuantity": 10,
-							"MaxQuantity": 25
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "688",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1901,40 +1335,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "910",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"ItemID": "909",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "259",
-							"MinQuantity": 3,
-							"MaxQuantity": 7
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "766",
-							"MinQuantity": 10,
-							"MaxQuantity": 25
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "766",
-							"MinQuantity": 5,
-							"MaxQuantity": 13
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -1962,40 +1375,19 @@
 					"RequiredTags": [
 						"id_(o)Beluga"
 					],
-					"SpawnTime": 3,
+					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
+						{
 							"RequiredPopulation": 10,
-							"Chance": 0.4,
+							"Chance": 0.01,
+							"ItemID": "72",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.5,
 							"ItemID": "812",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "459",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "689",
-							"MinQuantity": 2,
-							"MaxQuantity": 4
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "86",
-							"MinQuantity": 3,
-							"MaxQuantity": 6
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "334",
 							"MinQuantity": 1,
 							"MaxQuantity": 2
 						}
@@ -2027,40 +1419,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "687",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
 							"ItemID": "687",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "686",
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "686",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "686",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"MaxQuantity": 2
 						}
 					],
 					"PopulationGates": {
@@ -2088,42 +1459,21 @@
 					"RequiredTags": [
 						"id_(o)Deep_Sea_Tuna"
 					],
-					"SpawnTime": 4,
+					"SpawnTime": 5,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "288",
+						{
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"ItemID": "386",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.5,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "692",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "690",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "690",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "690",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2153,38 +1503,24 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "336",
-							"MinQuantity": 1,
-							"MaxQuantity": 6
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "336",
+							"RequiredPopulation": 9,
+							"Chance": 0.05,
+							"ItemID": "768",
 							"MinQuantity": 1,
-							"MaxQuantity": 4
+							"MaxQuantity": 1
 						},
 						{
 							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "336",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
+							"Chance": 0.08,
+							"ItemID": "384",
+							"MinQuantity": 3,
+							"MaxQuantity": 8
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "336",
-							"MinQuantity": 1,
-							"MaxQuantity": 2
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "336",
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						}
@@ -2204,7 +1540,7 @@
 				}
 			}
 		},
-		{			
+		{
 			"LogName": "Fish Pond Data",
 			"Action": "EditData",
 			"Target": "Data/FishPondData",
@@ -2216,40 +1552,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "60",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "60",
+							"RequiredPopulation": 9,
+							"Chance": 0.05,
+							"ItemID": "909",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "60",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "60",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "60",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -2279,40 +1594,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "530",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "772",
+							"RequiredPopulation": 9,
+							"Chance": 0.05,
+							"ItemID": "692",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "772",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "459",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "459",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -2342,40 +1636,12 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "534",
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "637",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "302",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "286",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "286",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2405,40 +1671,12 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "459",
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "262",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "262",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "340",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "340",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2468,40 +1706,12 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "681",
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "577",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "564",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "564",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "564",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2531,40 +1741,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.6,
-							"ItemID": "444",
+						{
+							"RequiredPopulation": 8,
+							"Chance": 0.08,
+							"ItemID": "769",
+							"MinQuantity": 2,
+							"MaxQuantity": 5
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.7,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.3,
-							"ItemID": "444",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "444",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "457",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "457",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2594,40 +1783,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "286",
-							"MinQuantity": 5,
-							"MaxQuantity": 10
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "286",
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"ItemID": "829",
+							"MinQuantity": 1,
+							"MaxQuantity": 3
+						},
+						{
+							"RequiredPopulation": 1,
+							"Chance": 0.5,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2657,40 +1825,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "286",
-							"MinQuantity": 5,
-							"MaxQuantity": 10
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "286",
+							"RequiredPopulation": 9,
+							"Chance": 0.03,
+							"ItemID": "62",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
 						},
 						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
@@ -2720,40 +1867,12 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "219",
-							"MinQuantity": 5,
-							"MaxQuantity": 10
-						}, 
 						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "286",
+							"RequiredPopulation": 1,
+							"Chance": 0.9,
+							"ItemID": "812",
 							"MinQuantity": 1,
 							"MaxQuantity": 1
-						},
-						{
-							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "834",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
 						}
 					],
 					"PopulationGates": {
@@ -2783,40 +1902,19 @@
 					],
 					"SpawnTime": 4,
 					"ProducedItems": [
-						{ 
-							"RequiredPopulation": 10,
-							"Chance": 0.4,
-							"ItemID": "72",
-							"MinQuantity": 1,
-							"MaxQuantity": 3
-						}, 
-						{
-							"RequiredPopulation": 10,
-							"Chance": 0.2,
-							"ItemID": "72",
-							"MinQuantity": 1,
-							"MaxQuantity": 1
-						},
 						{
 							"RequiredPopulation": 7,
-							"Chance": 0.5,
-							"ItemID": "66",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
+							"Chance": 0.06,
+							"ItemID": "82",
+							"MinQuantity": 1,
+							"MaxQuantity": 2
 						},
 						{
-							"RequiredPopulation": 5,
-							"Chance": 0.5,
-							"ItemID": "66",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
-						},
-						{
-							"RequiredPopulation": 3,
-							"Chance": 0.4,
-							"ItemID": "66",
-							"MinQuantity": 3,
-							"MaxQuantity": 3
+							"RequiredPopulation": 1,
+							"Chance": 0.85,
+							"ItemID": "812",
+							"MinQuantity": 1,
+							"MaxQuantity": 1
 						}
 					],
 					"PopulationGates": {
